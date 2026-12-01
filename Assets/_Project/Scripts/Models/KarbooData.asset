@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2931d860c64f59042a513f319c760269, type: 3}
+  m_Name: KarbooData
+  m_EditorClassIdentifier: Assembly-CSharp::UrbanClash.Models.CharacterData
+  characterId: karboo
+  characterName: Karboo
+  characterType: 0
+  title: Spartan Brawler
+  themeColor: {r: 0.95, g: 0.28, b: 0.2, a: 1}
+  passiveDescription: 'Pasangan: Angka sama memberi +1 pada serang atau bertahan
+    (maks 1x/fase).'
+  maxHp: 13
+  attackStat: 3
+  defenseStat: 3
+  characterSprite: {fileID: 2796728981821785423, guid: 7e1753c91643f004893949bda2ede1f0, type: 3}
+  cardFrameSprite: {fileID: -4457850898058260020, guid: e9287995504c5d84499085b89796320a, type: 3}
